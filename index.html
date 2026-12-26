@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Birthday Adventure for Sindi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Great+Vibes&family=Dancing+Script:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/output.css" />
+<meta name="theme-color" content="#bfe3ff" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎂%3C/text%3E%3C/svg%3E" />
+<meta property="og:title" content="Birthday Adventure untuk Sindi 🎂" />
+<meta property="og:description" content="Ada petualangan kecil yang menunggumu. Yuk dibuka!" />
+</head>
+<body class="bg-sky-pastel text-slate-700">
+  <main id="app" class="relative h-full w-full">
+
+    <!-- SCENE 1 -->
+    <section id="scene-opening" class="scene bg-gradient-to-b from-sky-300 to-sky-pastel">
+      <div id="opening-sky" class="absolute inset-0">
+  <div class="wallpaper-bg"></div>
+  <div class="absolute inset-0 bg-white/20"></div>
+
+  <!-- Gelembung -->
+  <span class="bubble" style="left:8%;  width:70px;  height:70px"></span>
+  <span class="bubble" style="left:30%; width:46px;  height:46px"></span>
+  <span class="bubble" style="left:58%; width:90px;  height:90px"></span>
+  <span class="bubble" style="left:78%; width:54px;  height:54px"></span>
+  <span class="bubble" style="left:92%; width:38px;  height:38px"></span>
+
+  <!-- Bintang -->
+  <svg class="deco-star" style="left:6%; top:12%; width:48px" viewBox="0 0 24 24"><polygon points="12,1 15,9 23,9 17,14 19,22 12,17 5,22 7,14 1,9 9,9" fill="#8cc8f0" stroke="#4f9fd8" stroke-width="1.2" stroke-linejoin="round"/></svg>
+  <svg class="deco-star" style="left:84%; top:20%; width:38px" viewBox="0 0 24 24"><polygon points="12,1 15,9 23,9 17,14 19,22 12,17 5,22 7,14 1,9 9,9" fill="#8cc8f0" stroke="#4f9fd8" stroke-width="1.2" stroke-linejoin="round"/></svg>
+  <svg class="deco-star" style="left:48%; top:8%; width:30px" viewBox="0 0 24 24"><polygon points="12,1 15,9 23,9 17,14 19,22 12,17 5,22 7,14 1,9 9,9" fill="#fff3b0" stroke="#e8c84a" stroke-width="1.2" stroke-linejoin="round"/></svg>
+</div>
+
+      <div class="relative z-10 flex h-full flex-col items-center justify-center gap-4 px-4 text-center">
+        <div id="hero-wrap" class="relative grid place-items-center">
+        <div id="hero-bubble" class="hero-bubble">Happy Birthday, Sindi! 🎉</div>
+        <div id="hero" class="grid cursor-pointer place-items-center"></div>
+        <div id="hero-fx" class="hero-fx"></div>
+        </div>
+        <h1 id="welcome-text" class="text-center text-4xl font-extrabold leading-tight text-sky-600 drop-shadow-[0_3px_0_#fff] sm:text-6xl">Welcome to<br />Doraemon World!</h1>
+        <button id="btn-start" class="btn-cute btn-start">Start Adventure</button>
+      </div>
+    </section>
+
+    <!-- SCENE 2-7: stub -->
+ <section id="scene-birthday" class="scene party-room">
+  <div class="party-wall"></div>
+  <div class="party-floor"></div>
+  <div id="wall-stickers" class="wall-stickers" aria-hidden="true"></div>
+  <svg id="bunting" class="bunting" viewBox="0 0 1000 86" aria-hidden="true"></svg>
+
+  <div class="balloons" aria-hidden="true">
+    <i class="balloon" style="left:2%;  top:32%; --c:#ff9fbd"></i>
+    <i class="balloon" style="left:10%; top:44%; --c:#7ec4f5"></i>
+    <i class="balloon" style="left:5%;  top:56%; --c:#ffd35c"></i>
+    <i class="balloon" style="left:17%; top:27%; --c:#9be3b5"></i>
+    <i class="balloon" style="left:90%; top:34%; --c:#c7a8ff"></i>
+    <i class="balloon" style="left:82%; top:46%; --c:#9be3b5"></i>
+    <i class="balloon" style="left:93%; top:58%; --c:#ff9fbd"></i>
+    <i class="balloon" style="left:75%; top:28%; --c:#ffd35c"></i>
+  </div>
+
+  <svg class="gifts gifts-l" viewBox="0 0 260 260" aria-hidden="true"></svg>
+  <svg class="gifts gifts-r" viewBox="0 0 260 260" aria-hidden="true"></svg>
+
+  <h2 id="bday-title" class="bday-title">
+    <span class="line">HAPPY 25TH</span>
+    <span class="line">BIRTHDAY, SINDI!</span>
+  </h2>
+
+  <div class="party-stage">
+    <div id="dora-wrap" class="char-wrap">
+      <div id="dora-hat"></div>
+      <div id="dora-cake"></div>
+    </div>
+
+    <div class="cake-wrap">
+      <div id="wish" class="hero-bubble">Make a wish! ✨</div>
+
+      <div id="cake" class="cake">
+        <svg class="cake-art" viewBox="0 0 200 180" aria-hidden="true">
+          <defs>
+            <g id="sb">
+              <path d="M-8 -4 Q0 -8 8 -4 Q7 8 0 12 Q-7 8 -8 -4Z" fill="#ff5a6e"/>
+              <path d="M-6 -5 L-3 -9 L0 -6 L3 -9 L6 -5Z" fill="#6fcf7f" stroke="none"/>
+              <circle cx="-2" cy="2" r="1" fill="#fff" stroke="none"/><circle cx="3" cy="5" r="1" fill="#fff" stroke="none"/>
+            </g>
+            <path id="dl" d="M-7 4 Q-8 -4 0 -9 Q8 -4 7 4 Z" fill="#fff" stroke="#ffd0e0"/>
+          </defs>
+          <ellipse cx="100" cy="165" rx="95" ry="11" fill="#fff" stroke="#cfe3f5" stroke-width="3"/>
+          <g stroke="#fff" stroke-width="2.5" stroke-linejoin="round">
+            <!-- tingkat bawah -->
+            <rect x="22" y="100" width="156" height="62" rx="12" fill="#fff0b8"/>
+            <rect x="22" y="122" width="156" height="8" fill="#ffc2d8" stroke="none"/>
+            <rect x="22" y="140" width="156" height="6" fill="#bfe3ff" stroke="none"/>
+            <rect x="16" y="94" width="168" height="16" rx="8" fill="#bfe3ff"/>
+            <path d="M34 108 v12 a6 6 0 0 0 12 0 v-12 M68 108 v18 a6 6 0 0 0 12 0 v-18 M120 108 v14 a6 6 0 0 0 12 0 v-14 M152 108 v20 a6 6 0 0 0 12 0 v-20" fill="#bfe3ff"/>
+            <ellipse cx="34" cy="157" rx="8" ry="5.5" fill="#ffb3cf"/><ellipse cx="50" cy="157" rx="8" ry="5.5" fill="#9fd3f7"/>
+            <ellipse cx="66" cy="157" rx="8" ry="5.5" fill="#ffe27a"/><ellipse cx="82" cy="157" rx="8" ry="5.5" fill="#b9efd0"/>
+            <ellipse cx="98" cy="157" rx="8" ry="5.5" fill="#ffb3cf"/><ellipse cx="114" cy="157" rx="8" ry="5.5" fill="#9fd3f7"/>
+            <ellipse cx="130" cy="157" rx="8" ry="5.5" fill="#ffe27a"/><ellipse cx="146" cy="157" rx="8" ry="5.5" fill="#b9efd0"/>
+            <ellipse cx="162" cy="157" rx="8" ry="5.5" fill="#ffb3cf"/>
+            <use href="#sb" x="30" y="90"/><use href="#sb" x="170" y="90"/>
+            <!-- tingkat atas -->
+            <rect x="44" y="62" width="112" height="42" rx="10" fill="#ffd9e6"/>
+            <rect x="44" y="82" width="112" height="7" fill="#fff" stroke="none"/>
+            <rect x="40" y="56" width="120" height="14" rx="7" fill="#fff"/>
+            <path d="M52 68 v10 a5 5 0 0 0 10 0 v-10 M96 68 v14 a5 5 0 0 0 10 0 v-14 M138 68 v9 a5 5 0 0 0 10 0 v-9" fill="#fff"/>
+            <use href="#dl" x="50" y="54"/><use href="#sb" x="68" y="48"/><use href="#dl" x="86" y="54"/>
+            <use href="#dl" x="114" y="54"/><use href="#sb" x="132" y="48"/><use href="#dl" x="150" y="54"/>
+          </g>
+        </svg>
+
+        <!-- Lilin angka 25 -->
+    <div class="num-candles">
+    <div class="num">
+    <svg viewBox="0 0 60 90" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <defs><path id="n2" d="M17 30 Q17 17 30 17 Q44 17 44 30 Q44 41 31 53 L17 72 L45 72"/></defs>
+      <use href="#n2" stroke="#e85d9a" stroke-width="22"/>
+      <use href="#n2" stroke="#ff9fc8" stroke-width="15"/>
+      <use href="#n2" stroke="#fff" stroke-width="4" stroke-dasharray="0.1 11"/>
+    </svg>
+    <i class="flame flame-lg flame-num" style="left:50%; top:calc(7% - 17px)"></i>
+  </div>
+  <div class="num">
+    <svg viewBox="0 0 60 90" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <defs><path id="n5" d="M44 18 L22 18 L19 42 Q26 37 33 37 Q46 38 46 54 Q46 72 31 72 Q20 72 16 64"/></defs>
+      <use href="#n5" stroke="#3f9be0" stroke-width="22"/>
+      <use href="#n5" stroke="#7ec4f5" stroke-width="15"/>
+      <use href="#n5" stroke="#fff" stroke-width="4" stroke-dasharray="0.1 11"/>
+    </svg>
+    <i class="flame flame-lg flame-num" style="left:73%; top:calc(8% - 17px)"></i>
+  </div>
+</div>
+      </div>
+
+      <!-- Meja kue -->
+      <div class="cake-table" aria-hidden="true">
+        <i class="tt-leg tt-l"></i><i class="tt-leg tt-r"></i>
+        <i class="tt-cloth"></i><i class="tt-top"></i>
+      </div>
+    </div>
+
+    <div id="sindi-wrap" class="char-wrap">
+      <div id="sindi-bubble" class="hero-bubble"></div>
+      <div id="sindi-img"></div>
+    </div>
+  </div>
+
+  <div id="confetti" class="confetti" aria-hidden="true"></div>
+  <button id="btn-blow" class="btn-cute btn-start btn-blow">🎤 Blow The Candles</button>
+</section>
+
+<!--Adegan 3 -->    
+<section id="scene-letters" class="scene desk-scene">
+  <div class="desk-head">
+    <h2>Three Special Letters</h2>
+  </div>
+
+  <div class="round-table">
+    <svg id="table-art" class="table-art" viewBox="0 0 1000 1000" aria-hidden="true"></svg>
+    <div id="desk-envs" class="desk-envs"></div>
+  </div>
+
+  <div id="lm" class="lm" role="dialog" aria-modal="true" aria-label="Surat">
+    <div id="lm-back" class="lm-back"></div>
+    <div class="lm-wrap">
+      <div class="lm-stage">
+        <div id="lm-env-slot" class="lm-env-slot"></div>
+        <article id="lm-card" class="lm-card">
+          <div class="lm-scroll">
+            <h3 id="lm-title"></h3>
+            <div id="lm-text"></div>
+            <p id="lm-sign"></p>
+          </div>
+        </article>
+      </div>
+      <button id="lm-close" class="btn-cute">Close ✕</button>
+    </div>
+    <div id="lm-fx" class="lm-fx"></div>
+  </div>
+</section>
+
+<!--Scene 4-->
+<section id="scene-gallery" class="scene gal-scene">
+  <div id="gal-scroll" class="gal-scroll">
+    <div class="gal-inner">
+      <div id="gal-fit" class="gal-fit">
+        <div id="gal-stage" class="gal-stage">
+          <div class="gal-page left"></div>
+          <div class="gal-page right"></div>
+          <div class="gal-holes" aria-hidden="true"></div>
+          <div id="gal-deco" class="gal-deco" aria-hidden="true"></div>
+          <div id="gal-rings" class="gal-rings" aria-hidden="true"></div>
+          <div class="gal-head">
+            <div class="gal-ribbon"><h2 class="gal-title">Little Pieces of Memories</h2></div>
+          </div>
+          <div id="gal-board" class="gal-board"></div>
+          <div id="gal-stk" class="gal-stk" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Saran putar layar (hanya tampil saat HP tegak) -->
+  <div id="gal-rotate" class="gal-rotate">
+    <div class="gr-card">
+      <div class="gr-ico">📱</div>
+      <p>Putar ponselmu ke mode landscape agar scrapbook terlihat lebih bagus</p>
+      <button id="gal-rotate-skip" class="btn-cute">Tetap lihat</button>
+    </div>
+  </div>
+
+  <span id="gal-badge" class="gal-badge"></span>
+  <input id="gal-file" type="file" accept="image/*" hidden />
+  <div id="gal-toast" class="gal-toast"></div>
+
+  <!-- Foto diperbesar -->
+  <div id="gal-lb" class="gal-lb">
+    <div class="gal-back" data-close></div>
+    <figure class="lb-card">
+      <img id="lb-img" alt="" />
+      <figcaption id="lb-cap"></figcaption>
+    </figure>
+    <button class="btn-cute lb-close" data-close>Tutup ✕</button>
+  </div>
+</section>
+
+   <!--Scene 5--> 
+  <section id="scene-game" class="scene game-scene">
+  <div id="room-scroll" class="room-scroll">
+    <div class="room-box">
+      <svg id="room-svg" class="room-svg" viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice" aria-label="Kamar tidur"></svg>
+    </div>
+  </div>
+  <div class="room-vig"></div>
+
+  <aside id="g-note" class="g-note">
+    <b>Benda yang dicari</b>
+    <ul id="g-list" class="g-list"></ul>
+  </aside>
+
+  <div id="g-toast" class="g-toast"></div>
+  <div id="g-fx" class="g-fx"></div>
+
+  <!-- Kartu awal -->
+  <div id="g-intro" class="g-intro">
+    <div class="intro-card">
+      <span class="ic-deco" style="left:16px;top:26px">⭐</span>
+      <span class="ic-deco" style="right:16px;top:30px">✨</span>
+      <span class="ic-deco" style="left:20px;bottom:64px">🌙</span>
+      <span class="ic-deco" style="right:20px;bottom:60px">💖</span>
+      <div class="ic-ribbon">Let’s Play!</div>
+      <p class="ic-sub">Find 5 Magical Objects</p>
+      <p class="ic-pan">Geser layar untuk melihat seluruh kamar ↔</p>
+      <button id="g-start" class="btn-cute btn-start">Start</button>
+    </div>
+  </div>
+
+  <!-- Kartu menang -->
+  <div id="g-win" class="g-intro">
+    <div class="intro-card">
+      <span class="ic-deco" style="left:16px;top:26px">🎉</span>
+      <span class="ic-deco" style="right:16px;top:30px">✨</span>
+      <div class="ic-ribbon">Hebat, Sindi!</div>
+      <p class="ic-sub">Kelima benda ajaib sudah ditemukan! 🎉</p>
+      <button id="g-go" class="btn-cute btn-start">Lanjut ke Mystery Gift 🎁</button>
+    </div>
+  </div>
+</section>
+
+<!--Scene 6-->
+<section id="scene-gift" class="scene magic-room">
+  <div id="magic-rays" class="magic-rays"></div>
+  <div id="magic-stars" class="magic-stars"></div>
+
+  <div class="gift-col">
+    <div id="gift-orbs" class="gift-orbs"></div>
+
+    <h2 id="gift-title" class="gift-title">A Special Gift Just for You!</h2>
+    <div id="gift-slot" class="gift-slot"></div>
+
+    <div id="gift-card" class="gift-card">
+      <b id="gift-kind"></b>
+      <h3 id="gift-name"></h3>
+      <p id="gift-desc"></p>
+    </div>
+
+    <div class="gift-spacer"></div>
+    <div class="gift-dora-wrap">
+      <div id="gift-bubble" class="hero-bubble"></div>
+      <div id="gift-dora"></div>
+      <div id="pocket-glow" class="pocket-glow"></div>
+    </div>
+  </div>
+  <div id="gift-fx" class="gift-fx"></div>
+</section>
+
+<!--Scene 7-->
+   <section id="scene-closing" class="scene closing-scene">
+  <div id="cl-sky" class="cl-sky">
+    <div id="cl-stars" class="cl-stars"></div>
+    <i class="cl-shoot"></i>
+    <svg id="cl-moon" class="cl-moon" viewBox="0 0 100 100" aria-hidden="true">
+      <defs>
+        <mask id="cl-mm"><rect width="100" height="100" fill="#fff"/><circle cx="68" cy="40" r="34" fill="#000"/></mask>
+      </defs>
+      <circle cx="46" cy="52" r="38" fill="#fff3bf" mask="url(#cl-mm)"/>
+    </svg>
+  </div>
+
+  <div id="cl-glow" class="cl-glow"></div>
+
+  <svg class="cl-hills" viewBox="0 0 1000 200" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 70 Q160 10 330 60 T640 50 T1000 40 V200 H0Z" fill="#4a3a8c"/>
+    <path d="M0 110 Q220 50 420 100 T800 90 T1000 80 V200 H0Z" fill="#372d78"/>
+    <path d="M0 150 Q260 100 520 140 T1000 130 V200 H0Z" fill="#271f5c"/>
+  </svg>
+      <div id="cl-mound" class="cl-mound" aria-hidden="true">
+    <svg class="cl-mound-svg" viewBox="0 0 1000 200" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="cl-mg" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#6b59b9"/><stop offset=".45" stop-color="#4b3c9b"/><stop offset="1" stop-color="#2d2570"/>
+        </linearGradient>
+      </defs>
+      <path d="M0 200 L110 200 C150 200 170 190 190 165 C250 80 380 20 500 20 C620 20 750 80 810 165 C830 190 850 200 890 200 L1000 200 Z" fill="url(#cl-mg)"/>
+      <path d="M110 200 C150 200 170 190 190 165 C250 80 380 20 500 20 C620 20 750 80 810 165 C830 190 850 200 890 200" fill="none" stroke="#9a88ea" stroke-width="2.5" stroke-linecap="round" vector-effect="non-scaling-stroke" opacity=".85"/>
+    </svg>
+  </div>
+  <div id="cl-fireflies" class="cl-fireflies" aria-hidden="true"></div>
+
+  <canvas id="cl-fw" class="cl-fw" aria-hidden="true"></canvas>
+
+  <div class="cl-stage">
+    <div id="cl-dora" class="cl-char"><div id="cl-dora-img"></div></div>
+    <div id="cl-sindi" class="cl-char"><div id="cl-sindi-img"></div></div>
+  </div>
+
+  <p id="cl-title" class="cl-title">Until We Meet Again</p>
+  <div id="cl-static" class="cl-static">
+    <p>Another year, another beautiful chapter.</p>
+    <p>May your days always be filled with happiness, laughter, and wonderful memories.</p>
+    <p>Keep smiling and never stop dreaming!</p>
+    <p>Happy Birthday, Sindi Susan</p>
+  </div>
+  <p class="sr-only">Another year, another beautiful chapter. May your days always be filled with happiness, laughter, and wonderful memories. Keep smiling and never stop dreaming! Happy Birthday, Sindi Susan.</p>
+
+  <button id="cl-cta" class="cl-cta">&raquo; Pesan Terakhir &laquo;</button>
+  <button id="btn-restart" class="btn-cute btn-start cl-btn">Restart Adventure</button>
+
+  <!-- Surat malam -->
+  <div id="nl" class="nl" role="dialog" aria-modal="true" aria-label="Pesan terakhir">
+    <div id="nl-back" class="nl-back"></div>
+    <div class="nl-wrap">
+      <article id="nl-card" class="nl-card">
+        <div id="nl-stars" class="nl-stars" aria-hidden="true"></div>
+        <svg id="nl-moon" class="nl-moon" viewBox="0 0 100 100" aria-hidden="true">
+          <defs><mask id="nl-mm"><rect width="100" height="100" fill="#fff"/><circle cx="68" cy="40" r="34" fill="#000"/></mask></defs>
+          <circle cx="46" cy="52" r="38" fill="#fff3bf" mask="url(#nl-mm)"/>
+        </svg>
+        <div class="nl-scroll">
+          <h3 id="nl-title"></h3>
+          <div id="nl-text"></div>
+          <p id="nl-sign"></p>
+        </div>
+      </article>
+      <button id="nl-close" class="btn-cute">Tutup ✕</button>
+    </div>
+  </div>
+</section>
+
+    <!-- HUD: tombol Back/Next + indikator progres -->
+<nav class="pointer-events-none absolute inset-x-0 bottom-0 z-50 flex items-center justify-between gap-3 p-3" style="padding-bottom:max(0.75rem,env(safe-area-inset-bottom))">
+  <button id="btn-back" class="btn-cute pointer-events-auto invisible !px-4 !py-2">← Back</button>
+  <button id="btn-next" class="btn-cute pointer-events-auto invisible !px-4 !py-2">Next →</button>
+</nav>
+    <button id="btn-music" class="btn-cute invisible absolute right-3 z-50 !px-4 !py-2"
+        style="top:max(0.75rem,env(safe-area-inset-top))" aria-label="Musik ON/OFF">🔊</button>
+  </main>
+
+  <div id="loader" class="loader" role="status" aria-live="polite">
+  <span class="loader-float" style="left:12%; animation-delay:0s">💙</span>
+  <span class="loader-float" style="left:30%; animation-delay:.8s">✨</span>
+  <span class="loader-float" style="left:55%; animation-delay:.4s">🎈</span>
+  <span class="loader-float" style="left:75%; animation-delay:1.2s">💖</span>
+  <span class="loader-float" style="left:90%; animation-delay:.6s">⭐</span>
+
+  <div class="loader-star">
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <polygon points="50,5 61,37 95,38 68,58 78,92 50,72 22,92 32,58 5,38 39,37"
+               fill="#ffd84d" stroke="#f5b82e" stroke-width="3" stroke-linejoin="round"/>
+      <circle cx="42" cy="50" r="3.2" fill="#5a4a3a"/>
+      <circle cx="58" cy="50" r="3.2" fill="#5a4a3a"/>
+      <ellipse cx="35" cy="58" rx="5" ry="3" fill="#ff9fbd" opacity=".8"/>
+      <ellipse cx="65" cy="58" rx="5" ry="3" fill="#ff9fbd" opacity=".8"/>
+      <path d="M44 59 Q50 66 56 59" stroke="#5a4a3a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    </svg>
+  </div>
+
+  <div class="loader-bar"><div id="loader-fill"></div></div>
+</div>
+
+  <script src="assets/js/vendor/gsap.min.js"></script>
+  <script src="assets/js/vendor/supabase.js"></script>
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@import "./custom.css";
+
+@source "../../index.html";
+@source "../js";
+
+@theme {
+  --color-sky-pastel: #bfe3ff;
+  --color-cream: #fff8e7;
+  --color-pinky: #ffd6e5;
+  --color-sunny: #fff3b0;
+  --font-cute: "Baloo 2", "Comic Sans MS", system-ui, sans-serif;
+}

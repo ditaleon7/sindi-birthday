@@ -1,0 +1,22 @@
+{
+  "name": "doraemon-birthday",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+"scripts": {
+  "css": "node scripts/vendor.js && tailwindcss -i ./assets/css/input.css -o ./assets/css/output.css --watch",
+  "build": "node scripts/build.js"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.121.0",
+    "gsap": "^3.15.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
